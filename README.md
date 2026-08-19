@@ -1,4 +1,4 @@
-# Hi, I'm Farah Yakoubi 👋
+# Hi, I'm Farah Yakoubi 
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=700&color=6C63FF&center=true&vCenter=true&width=440&lines=Applied+Computer+Science+Student;Software+Management;Power+Platform;Exploring+Data+%26+Machine+Learning;Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
@@ -12,12 +12,11 @@ Applied Computer Science student (Software Management) with a Bachelor's degree 
 
 ---
 
-### 🧭 What I'm about
+### 💡 Interests
 
-- 🔧 Building low-code business solutions with Power Platform 
+- 🔧 Building low-code business solutions with Power Platform
 - 📊 Exploring data analysis and machine learning — from EDA to model building
-- 💼 Bringing a Business Management background into how I approach technical projects
-- 🔄 Interested in the connection between business processes and the software that runs them
+
 
 ### 🛠️ Tools & Tech
 
@@ -45,5 +44,5 @@ Applied Computer Science student (Software Management) with a Bachelor's degree 
 
 ---
 
-<sub>Open to internships</sub>
+
 
