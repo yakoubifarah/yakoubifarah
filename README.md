@@ -6,6 +6,12 @@
 
 ---
 
+### About Me
+
+Applied Computer Science student (Software Management) with a Bachelor's degree in Business Management, bridging business needs and technical solutions. I care about how software actually gets used, not just how it's built, and I like being the person who understands both sides of that conversation.
+
+---
+
 ### 🧭 What I'm about
 
 - 🔧 Building low-code business solutions with Power Platform 
@@ -31,10 +37,6 @@
 ![YOLOv8](https://img.shields.io/badge/-YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-### 📊 GitHub Stats
-
-![Farah's GitHub stats](https://github-readme-stats.vercel.app/api?username=farahyakouvi-vives&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=farahyakouvi-vives&layout=compact)
 
 
 ### 📫 Let's connect
