@@ -1,6 +1,7 @@
 # Hi, I'm Farah Yakoubi 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=700&color=6C63FF&center=true&vCenter=true&width=600&lines=Applied+Computer+Science+Student;Software+Management+%7C+Power+Platform;Exploring+Data+%26+Machine+Learning;Open+to+Internships+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&size=22&pause=700&color=6C63FF&center=true&vCenter=true&width=600&lines=Applied+Computer+Science+Student;Software+Management+%7C+Power+Platform;Exploring+Data+%26+Machine+Learning;Open+to+Internships+%F0%9F%9A%80)](https://git.io/typing-svg)
+
 ---
 
 ### 🧭 What I'm about
