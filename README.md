@@ -1,7 +1,7 @@
 # Hi, I'm Farah Yakoubi 
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code+Bold&size=20&pause=700&color=6C63FF&center=true&vCenter=true&width=440&lines=Welcome+to+my+profile+%F0%9F%91%8B;Applied+Computer+Science+Student;Software+Management;Power+Platform+%7C+Power+BI;Exploring+Data+%26+Machine+Learning;Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code+Bold&size=20&pause=700&color=6C63FF&center=true&vCenter=true&width=440&lines=Welcome+to+my+GitHub+profile;Applied+Computer+Science+Student;Majoring+in+Software+Management;Interested+in+Business+%26+IT+alignment;Passionate+about+Data-Driven+Decisions;Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
 ---
