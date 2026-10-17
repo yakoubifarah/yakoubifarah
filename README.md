@@ -38,9 +38,6 @@ Applied Computer Science student (Software Management) with a Bachelor's degree 
 
 
 
-### 📫 Let's connect
-
-- Email: farah.yakoubi@student.vives.be
 
 ---
 
