@@ -1,7 +1,7 @@
 # Hi, I'm Farah Yakoubi 
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code+Bold&size=20&pause=700&color=6C63FF&center=true&vCenter=true&width=440&lines=Welcome+to+my+GitHub+profile;Applied+Computer+Science+Student;Majoring+in+Software+Management;Interested+in+Business+%26+IT+alignment;Passionate+about+Data-Driven+Decisions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code+Bold&size=20&pause=700&color=6C63FF&center=true&vCenter=true&width=440&lines=Welcome+to+my+GitHub+profile;Applied+Computer+Science+Student;Majoring+in+Software+Management;Interested+in+Business+%26+IT+alignment;" alt="Typing SVG" />
 </div>
 
 ---
@@ -11,11 +11,6 @@
 Applied Computer Science student (Software Management) with a Bachelor's degree in Business Management, bridging business needs and technical solutions. I care about how software actually gets used, not just how it's built, and I like being the person who understands both sides of that conversation.
 
 ---
-
-### 💡 Interests
-
-- 🔧 Building low-code business solutions with Power Platform
-- 📊 Exploring data analysis and machine learning — from EDA to model building
 
 
 ### 🛠️ Tools & Tech
